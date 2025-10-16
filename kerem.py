@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 #random sayi uretim katsayisi
-seed = 13
+seed = 42
 
 # veri setinin yüklenmesi
 df = pd.read_csv("heart.csv")
@@ -74,3 +74,4 @@ ax.set_title('Random forest\nözellik önemi', fontsize = title_fs)
 plt.tight_layout()
 plt.savefig("ozellik_onem.png",dpi=120) 
 plt.close()
+
